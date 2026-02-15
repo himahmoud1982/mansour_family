@@ -1,0 +1,14 @@
+flutter_native_splash:
+  color: "#4B5320"
+  image: assets/images/family_icon.png
+  branding: assets/images/family_icon.png
+  color_dark: "#4B5320"
+  image_dark: assets/images/family_icon.png
+
+  android_12:
+    image: assets/images/family_icon.png
+    icon_background_color: "#4B5320"
+    color: "#4B5320"
+
+  ios: true
+  android: true

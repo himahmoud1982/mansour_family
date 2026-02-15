@@ -1,0 +1,104 @@
+{
+    "app": {
+        "name": "Al-Mansour Al-Mahsiri",
+        "subtitle": "Al-Mansour Family App",
+        "title": "Al-Mansour Al-Mahsiri"
+    },
+    "testing": {
+        "welcome": "Welcome",
+        "localization_test": "Localization Test",
+        "services_initialized": "Services initialized successfully",
+        "notification_test": "Notification Test",
+        "services_initialized": "Services initialized successfully"
+    },
+    "auth": {
+        "enter_phone": "Enter your phone number",
+        "phone_number": "Phone Number",
+        "send_otp": "Send Code",
+        "otp_sent": "OTP sent successfully",
+        "otp_failed": "Failed to send OTP",
+        "enter_otp": "Enter verification code",
+        "invalid_otp": "Invalid code",
+        "otp_code": "OTP Code",
+        "verify": "Verify",
+        "change_number": "Change Number",
+        "login": "Login",
+        "logout": "Logout",
+        "verify_otp": "Verify Code",
+        "accept_terms": "I accept the Terms and Conditions",
+        "change_language": "Change Language"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "no_user_data": "No user data",
+        "funds": "Funds",
+        "transactions": "Transactions",
+        "blood_bank": "Blood Bank",
+        "community": "Community",
+        "family_tree": "Family Tree",
+        "directory": "Directory",
+        "admin": "Admin",
+        "error": "An error occurred",
+        "my_wallet": "My Wallet",
+        "profile": "Profile",
+        "settings": "Settings"
+    },
+    "general": {
+        "welcome": "Welcome",
+        "continue": "Continue",
+        "cancel": "Cancel",
+        "save": "Save",
+        "edit": "Edit",
+        "delete": "Delete",
+        "confirm": "Confirm",
+        "loading": "Loading...",
+        "no_data": "No data available",
+        "success": "Success",
+        "error_occurred": "An error occurred"
+    },
+    "finance": {
+        "balance": "Balance",
+        "total_balance": "Total Balance",
+        "debt": "Debt",
+        "pay_now": "Pay Now",
+        "upload_proof": "Upload Payment Proof",
+        "monthly_fee": "Monthly Fee",
+        "charity_fund": "Charity Fund",
+        "loan_fund": "Loan Fund",
+        "request_loan": "Request Loan"
+    },
+    "status": {
+        "pending_approval": "Pending Approval",
+        "approved": "Approved",
+        "rejected": "Rejected"
+    },
+    "social": {
+        "events": "Events",
+        "polls": "Polls",
+        "announcements": "Announcements",
+        "heritage": "Heritage & History"
+    },
+    "medical": {
+        "blood_type": "Blood Type",
+        "i_want_to_donate": "I Want to Donate",
+        "find_donor": "Find a Donor",
+        "call_donor": "Call Donor",
+        "emergency_contact": "Emergency Contact",
+        "urgent_blood_need": "Urgent Blood Need"
+    },
+    "admin": {
+        "admin_panel": "Admin Panel",
+        "user_management": "User Management",
+        "approve_payments": "Approve Payments",
+        "add_expense": "Add Expense",
+        "blacklist": "Blacklist",
+        "audit_logs": "Audit Logs",
+        "role_super_admin": "Super Admin",
+        "role_admin": "Admin",
+        "role_user": "User"
+    },
+    "legal": {
+        "terms_and_conditions": "Terms and Conditions",
+        "privacy_policy": "Privacy Policy"
+    }
+}

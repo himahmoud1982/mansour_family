@@ -1,0 +1,431 @@
+﻿Running Gradle task 'assembleDebug'...                          
+flutter : e: Failed 
+connecting to the 
+daemon in 4 retries
+At line:1 char:1
++ flutter build apk 
+--debug 2>&1 | 
+Out-File -FilePath 
+build_err.txt -En ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (e: Failed    
+ conne...on in 4 r    
+etries:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+e: Daemon compilation 
+failed: Could not 
+connect to Kotlin 
+compile daemon
+java.lang.RuntimeExcep
+tion: Could not 
+connect to Kotlin 
+compile daemon
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leKotlinCompilerWork.c
+ompileWithDaemon(Gradl
+eKotlinCompilerWork.kt
+:214)
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leKotlinCompilerWork.c
+ompileWithDaemonOrFall
+backImpl(GradleKotlinC
+ompilerWork.kt:159)
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leKotlinCompilerWork.r
+un(GradleKotlinCompile
+rWork.kt:111)
+	at org.jetbrains.kotl
+in.compilerRunner.Grad
+leCompilerRunnerWithWo
+rkers$GradleKotlinComp
+ilerWorkAction.execute
+(GradleCompilerRunnerW
+ithWorkers.kt:76)
+	at org.gradle.workers
+.internal.DefaultWorke
+rServer.execute(Defaul
+tWorkerServer.java:63)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1$1.creat
+e(NoIsolationWorkerFac
+tory.java:66)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1$1.creat
+e(NoIsolationWorkerFac
+tory.java:62)
+	at org.gradle.interna
+l.classloader.ClassLoa
+derUtils.executeInClas
+sloader(ClassLoaderUti
+ls.java:100)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1.lambda$
+execute$0(NoIsolationW
+orkerFactory.java:62)
+	at org.gradle.workers
+.internal.AbstractWork
+er$1.call(AbstractWork
+er.java:44)
+	at org.gradle.workers
+.internal.AbstractWork
+er$1.call(AbstractWork
+er.java:41)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:209)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$Cal
+lableBuildOperationWor
+ker.execute(DefaultBui
+ldOperationRunner.java
+:204)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:66)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner$2.e
+xecute(DefaultBuildOpe
+rationRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:166)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.exe
+cute(DefaultBuildOpera
+tionRunner.java:59)
+	at org.gradle.interna
+l.operations.DefaultBu
+ildOperationRunner.cal
+l(DefaultBuildOperatio
+nRunner.java:53)
+	at org.gradle.workers
+.internal.AbstractWork
+er.executeWrappedInBui
+ldOperation(AbstractWo
+rker.java:41)
+	at org.gradle.workers
+.internal.NoIsolationW
+orkerFactory$1.execute
+(NoIsolationWorkerFact
+ory.java:59)
+	at org.gradle.workers
+.internal.DefaultWorke
+rExecutor.lambda$submi
+tWork$0(DefaultWorkerE
+xecutor.java:174)
+	at java.base/java.uti
+l.concurrent.FutureTas
+k.run(Unknown Source)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.runExecuti
+on(DefaultConditionalE
+xecutionQueue.java:194
+)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.access$700
+(DefaultConditionalExe
+cutionQueue.java:127)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner$1.run(Defa
+ultConditionalExecutio
+nQueue.java:169)
+	at org.gradle.interna
+l.Factories$1.create(F
+actories.java:31)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.withLocks(D
+efaultWorkerLeaseServi
+ce.java:263)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:127)
+	at org.gradle.interna
+l.work.DefaultWorkerLe
+aseService.runAsWorker
+Thread(DefaultWorkerLe
+aseService.java:132)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.runBatch(D
+efaultConditionalExecu
+tionQueue.java:164)
+	at org.gradle.interna
+l.work.DefaultConditio
+nalExecutionQueue$Exec
+utionRunner.run(Defaul
+tConditionalExecutionQ
+ueue.java:133)
+	at java.base/java.uti
+l.concurrent.Executors
+$RunnableAdapter.call(
+Unknown Source)
+	at java.base/java.uti
+l.concurrent.FutureTas
+k.run(Unknown Source)
+	at org.gradle.interna
+l.concurrent.ExecutorP
+olicy$CatchAndRecordFa
+ilures.onExecute(Execu
+torPolicy.java:64)
+	at org.gradle.interna
+l.concurrent.AbstractM
+anagedExecutor$1.run(A
+bstractManagedExecutor
+.java:48)
+	at java.base/java.uti
+l.concurrent.ThreadPoo
+lExecutor.runWorker(Un
+known Source)
+	at java.base/java.uti
+l.concurrent.ThreadPoo
+lExecutor$Worker.run(U
+nknown Source)
+	at java.base/java.lan
+g.Thread.run(Unknown 
+Source)
+
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Background
+Worker.kt:14:44: 
+error: unresolved 
+reference 'shim'.
+exception: import io.f
+lutter.embedding.engin
+e.plugins.shim.ShimPlu
+ginRegistry
+exception:            
+                      
+          ^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Background
+Worker.kt:98:55: 
+error: unresolved 
+reference 
+'registerWith'.
+exception:            
+ WorkmanagerPlugin.plu
+ginRegistryCallback?.r
+egisterWith(ShimPlugin
+Registry(engine!!))
+exception:            
+                      
+                     
+^^^^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Background
+Worker.kt:98:68: 
+error: unresolved 
+reference 
+'ShimPluginRegistry'.
+exception:            
+ WorkmanagerPlugin.plu
+ginRegistryCallback?.r
+egisterWith(ShimPlugin
+Registry(engine!!))
+exception:            
+                      
+                      
+            
+^^^^^^^^^^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:35:52: 
+error: unresolved 
+reference 'PluginRegis
+trantCallback'.
+exception:         
+var pluginRegistryCall
+back: PluginRegistry.P
+luginRegistrantCallbac
+k? = null
+exception:            
+                      
+                  ^^^^
+^^^^^^^^^^^^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:38:52: 
+error: unresolved 
+reference 'Registrar'.
+exception:         
+fun registerWith(regis
+trar: PluginRegistry.R
+egistrar) {
+exception:            
+                      
+                  
+^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:40:49: 
+error: unresolved 
+reference 'context'.
+exception:            
+ plugin.onAttachedToEn
+gine(registrar.context
+(), 
+registrar.messenger())
+exception:            
+                      
+               ^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:40:70: 
+error: unresolved 
+reference 'messenger'.
+exception:            
+ plugin.onAttachedToEn
+gine(registrar.context
+(), 
+registrar.messenger())
+exception:            
+                      
+                      
+              
+^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:41:23: 
+error: unresolved 
+reference 'addViewDest
+royListener'.
+exception:            
+ registrar.addViewDest
+royListener {
+exception:            
+           
+^^^^^^^^^^^^^^^^^^^^^^
+exception: c:\Users\m.
+mansour\AppData\Local\
+Pub\Cache\hosted\pub.d
+ev\workmanager-0.5.2\a
+ndroid\src\main\kotlin
+\dev\fluttercommunity\
+workmanager\Workmanage
+rPlugin.kt:49:80: 
+error: unresolved 
+reference 'PluginRegis
+trantCallback'.
+exception:         
+fun setPluginRegistran
+tCallback(pluginRegist
+ryCallback: PluginRegi
+stry.PluginRegistrantC
+allback) {
+exception:            
+                      
+                      
+                      
+  ^^^^^^^^^^^^^^^^^^^^
+^^^^
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':workmanager:com
+pileDebugKotlin'.
+> A failure occurred 
+while executing org.je
+tbrains.kotlin.compile
+rRunner.GradleCompiler
+RunnerWithWorkers$Grad
+leKotlinCompilerWorkAc
+tion
+   > Compilation 
+error. See log for 
+more details
+
+* Try:
+> Run with 
+--stacktrace option 
+to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at htt
+ps://help.gradle.org.
+
+BUILD FAILED in 11s
+Running Gradle task 'assembleDebug'...                             11.4s
+Gradle task 
+assembleDebug failed 
+with exit code 1

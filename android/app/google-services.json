@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "585196888155",
+    "project_id": "mansour-family",
+    "storage_bucket": "mansour-family.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:585196888155:android:23ed98653f202d57eb5f7e",
+        "android_client_info": {
+          "package_name": "com.mansour.mansour_family"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlZsVEeFnKwcabWuHavm3M_faY2SIlEQg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

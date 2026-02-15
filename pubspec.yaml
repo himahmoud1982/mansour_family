@@ -1,0 +1,91 @@
+name: mansour_family
+description: "Al-Mansour Family App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core & Services
+  firebase_core: ^4.4.0
+  firebase_auth: ^6.1.4
+  cloud_firestore: ^6.1.2
+  firebase_storage: ^13.0.6
+  firebase_messaging: ^16.1.1
+
+  # State Management (Riverpod)
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation & Routing
+  go_router: ^17.1.0
+
+  # Code Generation Annotations
+  json_annotation: ^4.9.0
+  freezed_annotation: ^2.4.4
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.5
+
+  # Functional Programming & Error Handling
+  fpdart: 1.2.0
+  equatable: ^2.0.7
+
+  # Background Tasks & Notifications
+  workmanager: ^0.9.0+3
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+
+  # UI & Utilities
+  google_mobile_ads: ^7.0.0
+  easy_localization: ^3.0.8
+  graphview: ^1.5.1
+  url_launcher: ^6.3.2
+  connectivity_plus: ^6.1.0
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^6.0.2
+  image_picker: ^1.2.1
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  cupertino_icons: ^1.0.6
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Linting
+  flutter_lints: ^4.0.0
+
+  # Code Generators (Important!)
+  build_runner: ^2.5.4
+  riverpod_generator: ^2.6.4
+  freezed: ^2.5.8
+  json_serializable: ^6.9.5
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.1
+
+  # Testing
+  mockito: ^5.4.4
+  fake_cloud_firestore: ^4.0.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/family_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#4B5320"
+  adaptive_icon_foreground: "assets/images/family_logo.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/translations/
